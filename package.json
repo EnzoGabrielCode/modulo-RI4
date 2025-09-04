@@ -8,5 +8,13 @@
   },
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "\"# modulo-RI4\"",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EnzoGabrielCode/modulo-RI4.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EnzoGabrielCode/modulo-RI4/issues"
+  },
+  "homepage": "https://github.com/EnzoGabrielCode/modulo-RI4#readme"
 }
